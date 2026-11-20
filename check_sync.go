@@ -212,6 +212,8 @@ func checkSync() (err error) {
 	// DevStats to build annotations/ranges - so DevStats uses 'spec' repo
 	// kubefleet: the correct repo is still azure/fleet, not the new opne kubefleet-dev/kubefleet
 	// sdc: landscape lists 'sdcio/docs' (docs-only repo) while DevStats uses the main code repo 'sdcio/data-server'
+	// vm-api: landscape lists the new 'vm-api/vm-api' repo while DevStats keeps the main code repo 'vmware-tanzu/vm-operator'
+	// caipe: landscape lists 'caipe-io/ai-platform-engineering' while DevStats main repo is 'caipe-io/caipe-cli'
 	// Format is sting => 2 strings: landscape project name => expected landscape repo, expected devstats repo
 	// exceptions:
 	ignoreRepo := map[string][2]string{
@@ -244,6 +246,8 @@ func checkSync() (err error) {
 		"sdc":                     {"sdcio/docs", "sdcio/data-server"},
 		"ratify":                  {"ratify-project/ratify", "notaryproject/ratify"},
 		"openmetrics":             {"openobservability/openmetrics", "prometheus/openmetrics"},
+		"vm-api":                  {"vm-api/vm-api", "vmware-tanzu/vm-operator"},
+		"caipe":                   {"caipe-io/ai-platform-engineering", "caipe-io/caipe-cli"},
 	}
 	// Some projects have wrong join date in landscape.yml, ignore this
 	// KubeDL joined at the same day as few projects before and landscape.yml is 1 year off
