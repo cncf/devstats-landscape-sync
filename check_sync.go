@@ -232,6 +232,7 @@ func checkSync() (err error) {
 		// "bootc":                   {"containers/bootc", "bootc-dev/bootc"},
 		// "tinkerbell":              {"tinkerbell/tinkerbell", "tinkerbell/tink"},
 		// "kubewarden":              {"kubewarden/kubewarden-controller", "kubewarden/adm-controller"},
+		// "openshell":               {"nvidia/openshell", "ai-openshell/openshell"},
 		"keptn":                   {"keptn/lifecycle-toolkit", "keptn/keptn"},
 		"confidential containers": {"confidential-containers/confidential-containers", "confidential-containers/operator"},
 		"opengitops":              {"open-gitops/project", "cncf/tag-app-delivery"},
@@ -249,7 +250,6 @@ func checkSync() (err error) {
 		"openmetrics":             {"openobservability/openmetrics", "prometheus/openmetrics"},
 		"vm-api":                  {"vm-api/vm-api", "vmware-tanzu/vm-operator"},
 		"caipe":                   {"caipe-io/ai-platform-engineering", "caipe-io/caipe-cli"},
-		"openshell":               {"nvidia/openshell", "ai-openshell/openshell"},
 	}
 	// Some projects have wrong join date in landscape.yml, ignore this
 	// KubeDL joined at the same day as few projects before and landscape.yml is 1 year off
