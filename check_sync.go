@@ -134,6 +134,7 @@ func checkSync() (err error) {
 		"oauth2-proxy":              "oauth2 proxy",
 		"cedar policy":              "cedar",
 		"kai-scheduler":             "kai scheduler",
+		"openriti":                  "openriti (formerly openchoreo)",
 		// "serverless workflow": "open workflow specification",
 		// "gitops wg":                           "opengitops",
 	}
